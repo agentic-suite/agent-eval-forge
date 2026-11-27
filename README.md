@@ -1,6 +1,3 @@
-> [!NOTE]
-> This code has also been ported into [agentdrill](https://github.com/agentic-suite/agentsec-agentdrill).
-
 <div align="center">
 
 # Agent Eval Forge
