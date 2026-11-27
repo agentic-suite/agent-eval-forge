@@ -1,6 +1,5 @@
-> [!WARNING]
-> **Deprecated — superseded.** This repository is archived and no longer maintained.
-> Its work is being absorbed into [agentdrill](https://github.com/agentsec-ecosystem/agentdrill) as part of the [agentsec-ecosystem](https://github.com/agentsec-ecosystem).
+> [!NOTE]
+> This code has also been ported into [agentdrill](https://github.com/agentic-suite/agentsec-agentdrill).
 
 <div align="center">
 
