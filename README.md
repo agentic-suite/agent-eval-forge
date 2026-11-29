@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived. This project has moved to [agentsec-core](https://github.com/agentic-suite/agentsec-core)** (import tag `import/agent-eval-forge`). This repository is archived and no longer maintained.
+
 <div align="center">
 
 # Agent Eval Forge
